@@ -16,7 +16,7 @@ namespace GuessANumberApp
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new GuessANumberForm());
+            Application.Run(new Guess());
         }
     }
 }
